@@ -1,4 +1,5 @@
 # API Django REST Framework con MariaDB
+## *Autor* Carlos Mario Jiménez Jiménez 
 
 Finalidad: backend de una aplicación desarrollada con Django REST Framework y MariaDB.
 
